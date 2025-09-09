@@ -1,0 +1,16 @@
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  password: abc123456
+  database: mp_chat
+
+redis:
+  host: 127.0.0.1
+  port: 6379
+  password: 
+  db: 0
+
+jwt:
+  secret: sasliu9527
+  expires_in: 24h

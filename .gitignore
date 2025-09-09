@@ -1,0 +1,23 @@
+# Binaries
+/bin/
+/out/
+
+# Dependency directories
+/vendor/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Config files with secrets
+configs/*.local.yaml
+.env
